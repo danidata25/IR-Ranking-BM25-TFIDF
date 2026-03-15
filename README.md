@@ -1,4 +1,4 @@
-# IR-Ranking-BM25-TFIDF 🔍
+# IR-Ranking-BM25-TFIDF
 
 Implementation of **TF-IDF** and **BM25** ranking algorithms for an information retrieval system, evaluated on the **Cranfield Corpus**.
 
@@ -79,8 +79,8 @@ jupyter notebook ranking_evaluation.ipynb
 
 ```
 IR-Ranking-BM25-TFIDF/
-├── ranking_evaluation.ipynb   # Main notebook
-├── requirements.txt           # Dependencies
+├── ranking_evaluation.ipynb
+├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
