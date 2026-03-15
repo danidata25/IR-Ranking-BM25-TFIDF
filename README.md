@@ -1,6 +1,6 @@
 # IR-Ranking-BM25-TFIDF
 
-Implementation of **TF-IDF** and **BM25** ranking algorithms for an information retrieval system, evaluated on the **Cranfield Corpus**.
+Implementation of **TF-IDF** and **BM25** ranking algorithms for an information retrieval system, evaluated on the **Cranfield Corpus**
 
 ---
 
